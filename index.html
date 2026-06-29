@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Interior™ | Karena Rumah Tetangga Tidak Boleh Lebih Bagus</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0f0f10;
+font-family:Inter,sans-serif;
+color:#eee;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#d4af3720 1px,transparent 1px);
+background-size:40px 40px;
+animation:move 40s linear infinite;
+z-index:-2;
+}
+
+@keyframes move{
+from{transform:translate(0,0);}
+to{transform:translate(-300px,-300px);}
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80")
+center/cover;
+}
+
+h1{
+font-family:"Cormorant Garamond",serif;
+font-size:72px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.subtitle{
+font-size:22px;
+max-width:800px;
+margin:auto;
+opacity:.9;
+line-height:1.6;
+}
+
+.btn{
+margin-top:40px;
+display:inline-block;
+padding:18px 40px;
+background:#d4af37;
+color:#111;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 30px gold;
+}
+
+section{
+padding:90px 10%;
+}
+
+.title{
+font-size:42px;
+color:#d4af37;
+margin-bottom:40px;
+font-family:"Cormorant Garamond",serif;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#181818;
+padding:30px;
+border-radius:20px;
+transition:.4s;
+border:1px solid #333;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#d4af37;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#d4af37;
+}
+
+.quote{
+background:#141414;
+padding:60px;
+border-left:6px solid gold;
+font-size:26px;
+font-style:italic;
+margin-top:60px;
+line-height:1.8;
+}
+
+footer{
+padding:60px;
+text-align:center;
+background:#090909;
+color:#777;
+}
+
+.fake-price{
+font-size:55px;
+color:gold;
+margin:20px 0;
+font-weight:bold;
+}
+
+small{
+opacity:.6;
+}
+
+.gold{
+color:#d4af37;
+}
+
+marquee{
+background:gold;
+color:black;
+padding:8px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<marquee>
+🏆 Selamat datang para sultan. Jika Anda melihat harga dulu baru bertanya, mungkin website ini bukan untuk Anda. (Bercanda ya 😄)
+</marquee>
+
+<header>
+
+<div>
+
+<h1>ROYAL INTERIOR™</h1>
+
+<p class="subtitle">
+Interior mewah untuk orang yang ingin tamunya berkata
+<b>"Rumah ini apa museum?"</b>
+dan petugas PLN ikut minta foto.
+</p>
+
+<a class="btn" href="#paket">
+Lihat Paket Sultan
+</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="title">
+Kenapa Memilih Kami?
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🛋 Sofa Sultan</h3>
+<p>
+Empuknya membuat tamu lupa pulang.
+Kami tidak bertanggung jawab jika mertua menetap.
+</p>
+</div>
+
+<div class="card">
+<h3>💎 Marmer Premium</h3>
+<p>
+Lantai begitu mengkilap sampai robot vacuum merasa minder.
+</p>
+</div>
+
+<div class="card">
+<h3>👑 Lampu Kristal</h3>
+<p>
+Terangnya cukup untuk menerangi ego pemilik rumah.
+</p>
+</div>
+
+<div class="card">
+<h3>🍷 Ruang Tamu</h3>
+<p>
+Dirancang agar tamu langsung bertanya:
+"Ini rumah atau hotel bintang tujuh?"
+</p>
+</div>
+
+<div class="card">
+<h3>🎹 Piano Dekorasi</h3>
+<p>
+Tidak bisa dimainkan?
+Tidak masalah.
+Yang penting terlihat mahal.
+</p>
+</div>
+
+<div class="card">
+<h3>🚁 Area Helipad*</h3>
+<p>
+*Helikopternya tidak termasuk.
+Tetangga juga tidak wajib kagum.
+</p>
+</div>
+
+</div>
+
+<div class="quote">
+
+"Kami percaya kemewahan bukan soal kebutuhan...
+melainkan soal membuat tetangga bertanya,
+'Dia kerja apa sih?'"
+
+</div>
+
+</section>
+
+<section id="paket">
+
+<h2 class="title">
+Paket Interior
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🥉 Paket Orang Tajir</h3>
+
+<div class="fake-price">
+Rp999 Juta
+</div>
+
+<p>
+Sudah cukup membuat grup keluarga bertanya
+"kapan pindah rumah?"
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🥇 Paket Sultan Nasional</h3>
+
+<div class="fake-price">
+Rp9,9 Miliar
+</div>
+
+<p>
+Gratis parfum ruangan aroma "uang lama".
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>👑 Paket Crazy Rich Universe</h3>
+
+<div class="fake-price">
+Hubungi Akuntan Anda
+</div>
+
+<p>
+Harga terlalu sensitif untuk ditampilkan.
+Server kami ikut gugup.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Testimoni
+</h2>
+
+<div class="cards">
+
+<div class="card">
+⭐⭐⭐⭐⭐
+<p>
+"Sejak renovasi, kurir selalu bilang:
+'Pak, saya kira ini kedutaan.'"
+</p>
+</div>
+
+<div class="card">
+⭐⭐⭐⭐⭐
+<p>
+"Tetangga sekarang menyapa lebih sopan.
+Mungkin karena pagar saya lebih mahal daripada mobilnya."
+</p>
+</div>
+
+<div class="card">
+⭐⭐⭐⭐⭐
+<p>
+"Anak saya sekarang main petak umpet.
+Kami baru ketemu dua hari kemudian karena rumah terlalu besar."
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 class="gold">
+ROYAL INTERIOR™
+</h2>
+
+<br>
+
+<p>
+"Kemewahan memang tidak bisa membeli kebahagiaan...
+tetapi bisa membeli sofa yang sangat nyaman untuk memikirkannya."
+</p>
+
+<br>
+
+<small>
+Website ini adalah parodi dan dibuat hanya untuk hiburan. Semua harga, klaim, dan "kesombongan" di atas hanyalah lelucon. 😄
+</small>
+
+</footer>
+
+</body>
+</html>
